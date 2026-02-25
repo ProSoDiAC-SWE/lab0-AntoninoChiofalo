@@ -21,5 +21,5 @@ cosa studi, cosa ti appassiona.
 
 ## Contatti
 
-* GitHub: [@tuousername](https://github.com/tuousername)
-* Email: matricola@studenti.unime.it
+* GitHub: [@](https://github.com/tuousername)AntoninoChiofalo
+* Email: chfnnn04m03f158a@studenti.unime.it
